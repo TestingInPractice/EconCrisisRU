@@ -61,6 +61,17 @@
 | 5 | UI/UX Polish | Адаптивность, WCAG 2.1 AA, тесты | Этапы 1–4 |
 | 6 | Verification & Report | Интеграционное тестирование, финальный отчёт | Этапы 0–5 |
 
+## Деплой
+
+- **Репозиторий:** `https://github.com/TestingInPractice/EconCrisisRU`
+- **GitHub Pages:** `https://testinginpractice.github.io/EconCrisisRU/`
+- **Ветка Pages:** `gh-pages` (содержит собранный `dist/`)
+- **Токен:** сохранён в `.git/config` локально
+- **Команда деплоя:** `npm run deploy` (собирает и пушит в `gh-pages`)
+- **Vite base:** `/EconCrisisRU/`
+- **PWA scope:** `/EconCrisisRU/`
+- **Роутинг:** hash-based (`#/...`) — не требует 404.html
+
 ## Определения агентов (для добавления в .opencode/agents/)
 
 ### system-analyst
