@@ -1,4 +1,4 @@
-import{d as g,a as f}from"./index-3DtzFk7c.js";import{a as u,t as x,i as C}from"./chart-BQQYWKUs.js";async function I(v){try{const n=await g.getAllIndicators(),s=n.length>0?n:f;v.innerHTML=`
+import{d as g,a as f}from"./index-Bh56Hh-9.js";import{a as u,t as x,i as C}from"./chart-BQQYWKUs.js";async function I(v){try{const n=await g.getAllIndicators(),s=n.length>0?n:f;v.innerHTML=`
       <h1 class="page-title">📈 Макроэкономические индикаторы</h1>
       <p class="page-subtitle">Выберите показатель для просмотра динамики</p>
     `;let a="CPI";const l=document.createElement("div");l.style.display="flex",l.style.gap="24px",l.style.flexWrap="wrap";const d=document.createElement("div");d.className="panel",d.style.flex="0 0 300px",d.style.maxHeight="80vh",d.style.overflowY="auto";const p=document.createElement("div");p.className="panel-header",p.textContent=`Показатели (${s.length})`,d.appendChild(p);const c=document.createElement("div");c.className="panel-body",c.style.padding="0",c.id="indicator-list";const m=new Map;for(const e of s){const t=document.createElement("div");t.className="indicator-item",t.dataset.id=e.id,t.innerHTML=`

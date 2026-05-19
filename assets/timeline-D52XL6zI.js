@@ -1,4 +1,4 @@
-import{d as o,S as p}from"./index-3DtzFk7c.js";function c(i){return{critical:"Критический",high:"Высокий",medium:"Средний",low:"Низкий"}[i]||i}function v(i){return{default:"Дефолт",hyperinflation:"Гиперинфляция",recession:"Рецессия",currency:"Валютный кризис",structural:"Структурный кризис",agricultural:"Сельскохозяйственный"}[i]||i}async function g(i){const s=(await o.getCrisisEvents()).length>0?await o.getCrisisEvents():p,d=1895,l=2030-d;i.innerHTML=`
+import{d as o,S as p}from"./index-Bh56Hh-9.js";function c(i){return{critical:"Критический",high:"Высокий",medium:"Средний",low:"Низкий"}[i]||i}function v(i){return{default:"Дефолт",hyperinflation:"Гиперинфляция",recession:"Рецессия",currency:"Валютный кризис",structural:"Структурный кризис",agricultural:"Сельскохозяйственный"}[i]||i}async function g(i){const s=(await o.getCrisisEvents()).length>0?await o.getCrisisEvents():p,d=1895,l=2030-d;i.innerHTML=`
     <h1 class="page-title">⏳ Хронология экономических кризисов России</h1>
     <p class="page-subtitle">${s.length} кризисов с 1900 по 2026 год</p>
 
